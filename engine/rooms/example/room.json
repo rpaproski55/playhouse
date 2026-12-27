@@ -1,0 +1,8 @@
+{
+ "title": "Example room dollhouse",
+ "name": "Example room",
+ "about": "An interactive 3D dollhouse of an invented study with a daybed, desk, chair, shelf and rug.",
+ "views": {"home": "Bed", "desk": "Desk"},
+ "height": 13.1,
+ "baseboard": 0.6
+}

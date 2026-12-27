@@ -14,3 +14,9 @@ __pycache__/
 dollhouse/s_*.jpg
 dollhouse/t_*.jpg
 dollhouse/o_*.txt
+engine/rooms/*/index.html
+engine/rooms/*/s_*.jpg
+
+# Rooms are usually someone's home: only the invented example belongs in a public repo
+engine/rooms/*
+!engine/rooms/example/

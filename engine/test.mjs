@@ -1,0 +1,23 @@
+// node test.mjs [room folder]   works for any room; needs `python3 build.py <room folder>` first
+import {open} from './browser.mjs'
+const room=process.argv[2]||'rooms/example',{p,load,JPG,close}=await open(room);let bad=0
+const ok=(n,v,more='')=>{if(!v)bad++;console.log(v?'PASS':'FAIL',n,v?'':more)},wait=t=>p.waitForTimeout(t),st=()=>p.evaluate(()=>JSON.stringify(window.__d.state()))
+const pick=id=>p.evaluate(id=>{const d=window.__d;d.select(d.items.find(o=>o.userData.id===id))},id),saved=()=>p.waitForFunction(()=>document.getElementById('sv').textContent==='Layout saved',null,{timeout:20000,polling:100})
+const base=await st()
+ok('opens as filmed',base===await p.evaluate(()=>window.__d.base()));ok('nothing written on open',await p.evaluate(()=>window.__sets)===0)
+const pieces=await p.evaluate(()=>{const d=window.__d;return d.items.filter(o=>d.isFloor(o)&&d.kindOf(o)).map(o=>({id:o.userData.id,name:o.userData.name,kind:d.kindOf(o),size:d.dimsOf(o.userData.cat),over:(d.fitOf(o)?.over||[]).map(e=>e[0])}))})
+for(const q of pieces)console.log('    ',q.name,q.size.join(' x ')+' cm')
+ok('nothing overlaps at the start',pieces.every(q=>!q.over.length),JSON.stringify(pieces.filter(q=>q.over.length)))
+for(const k of await p.evaluate(()=>Object.keys(window.__d.rooms)))ok('view has a button: '+k,await p.locator(`[data-room=${k}]`).count()===1)
+const one=pieces.find(q=>q.kind==='bed')||pieces.find(q=>q.kind!=='rug')
+await p.click('#mv');await pick(one.id);await p.click('#tl');ok('turn',await st()!==base);await p.click('#undo');ok('undo',await st()===base)
+await pick(one.id);await p.click('#swap');await wait(300);await p.locator('#grid button').nth(1).click();await wait(300);ok('swap',await st()!==base)
+await p.click('#add');await p.locator('#grid button',{hasText:'Bookshelf'}).first().click();await wait(300);ok('add',(await st()).includes('"shelf"'))
+const last=pieces.at(-1);await pick(last.id);await p.click('#rm');ok('remove',await p.evaluate(id=>!window.__d.state().f.some(q=>q.i===id),last.id))
+await p.click('#add');await p.click('[data-tab=art]');await p.setInputFiles('#file',{name:'a.jpg',mimeType:'image/jpeg',buffer:JPG});await wait(1500);ok('own picture',(await st()).includes('u:img1'))
+await p.click('#ly');await p.fill('#nm','Test');await p.click('#keep button');await wait(500);await p.click('#shut2');await saved();const s=await st()
+await load();ok('same after reload',await st()===s)
+const open_=async n=>{await p.click('#ly');await p.locator('#list .row button',{hasText:n}).first().click()};await open_('As filmed');ok('back to as filmed',await st()===base);await open_('Test');ok('named layout opens',await st()===s)
+const wrong=await p.evaluate(()=>{const d=window.__d,U=d.dimsOf&&18.3,bad=[];for(const c of Object.keys(d.CAT)){if(c.startsWith('p-')||d.CAT[c].frame)continue;const k=d.CAT[c].k,id='p-t'+c;d.define(id,{name:'x',k,s:c,w:111,d:77,h:66,col:'#336699'});const g=new d.T.Group();d.CAT[id].build(g);const v=new d.T.Box3().setFromObject(g,true).getSize(new d.T.Vector3()).multiplyScalar(U),t=d.CAT[id].top,h=k==='rug'||d.CAT[c].tall?66:t?t*U:v.y;const[a,b]=k==='bed'?[v.z,v.x]:[v.x,v.z];if(Math.abs(a-111)>.6||Math.abs(b-77)>.6||Math.abs(h-66)>.6)bad.push(c+' '+[a,b,h].map(n=>n.toFixed(1)).join(' x '))}return bad})
+ok('every style builds to an entered size',!wrong.length,wrong.join());ok('no page errors',!p.errors.length)
+await close();process.exit(bad?1:0)

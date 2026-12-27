@@ -30,6 +30,7 @@ The scripts were written for one run. They expect `~/work`, and several have `sp
 3. **Level.** The first half of `prep.py` finds the floor, sets it to y=0 with +Y up, and undistorts. Output goes to `~/work/living`; later scripts read `~/work/ds` laid out as `images/ masks/ sparse/0/`, so rearrange it.
 4. **Mask people (optional).** `mask2.py`, a person detector then a segmenter. The mask half of `prep.py` was poor; do not use it. Masks only matter here because `ortho.py` leaves masked pixels out. With an empty room, use all-white masks.
 5. **Align to the walls.** `plan.py` finds the rotation that squares the walls to the axes (13 degrees here), saves `R.npy` and draws a top-down plan.
+   - **For a new room, use `square.py` instead of the floor fit in step 3 and the rotation here.** It levels and squares the room from straight edges in the pictures. On a second room the floor fit was about 4 degrees off, because furniture hid most of the floor. You still set the floor height and which wall faces which way.
 6. **Measure.** `pick.py`:
    - `P(frame,u,v,y=0)` intersects a pixel with the floor; use `x=` or `z=` for a wall plane.
    - `tri((frame,u,v),...)` finds a point seen in several frames and returns its error.
@@ -150,4 +151,5 @@ Add, Products, "Add from a link or photos". Code: the "pieces built from a parts
 - No tape measurement has confirmed the scale. The living area between the TV wall and the balcony-door wall is about 320 cm in the model: ask for that one first.
 - The two real paintings (`art1`, `art2`) are redrawn from the video. Straight-on photos would replace them.
 - Not tried on a real phone.
-- Modelling another space has not started. Order of work above is the method for it.
+- A second space has been modelled with this method. Its files are private; the reusable part is in `engine/`. Start new rooms there, not from `page.html`.
+- Measuring points and modelling furniture are still done by hand, and are nearly all of the work.
