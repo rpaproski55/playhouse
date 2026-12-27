@@ -1,0 +1,17 @@
+from pk import *
+def S(t,l): print(t,[p.tolist() for p in l])
+for X in(-2.6,-2.9):
+    S(f'head x={X} f279 topR,botR(shelf),topL',[P(279,*q,x=X) for q in((776,210),(738,365),(585,184))]);S('  f267',[P(267,*q,x=X) for q in((784,235),(752,390),(630,200))])
+S('far wall z26.8: corner top/f291, corner at table',[P(291,*q,z=26.8) for q in((868,10),(832,235))]);S(' f267 corner',[P(267,*q,z=26.8) for q in((545,20),(536,190))]);S(' f279',[P(279,*q,z=26.8) for q in((478,20),(476,170))])
+S('mirror z26.6',[P(315,*q,z=26.6) for q in((690,120),(788,118))]);S(' f331',[P(331,*q,z=26.6) for q in((682,165),(765,165))]);S(' f267',[P(267,*q,z=26.6) for q in((115,33),(210,47))])
+S('win x12.4 f331: left edge top?,left transom,mull T/transom/B,right edge top/trans/sill',[P(331,*q,x=12.4) for q in((95,5),(170,300),(462,5),(462,262),(465,385),(630,5),(630,245),(640,330))])
+S(' f315',[P(315,*q,x=12.4) for q in((455,5),(470,240),(478,370),(640,205),(635,310))])
+S(' sill front edge x11.9',[P(331,*q,x=11.9) for q in((170,520),(400,440),(640,350))])
+S(' f303 left edge transom / L sill',[P(303,*q,x=12.4) for q in((200,290),(250,490))])
+S('table L z25 top',[P(291,*q,y=3.2) for q in((772,258),(850,262))])
+S('blanket on top y2.9',[P(279,*q,y=2.9) for q in((245,505),(615,325),(165,268),(405,228))]);S('   f267',[P(267,*q,y=2.9) for q in((305,453),(637,340),(250,247),(490,243))])
+S('mattress near edge y2.8 pillow end',[P(267,*q,y=2.8) for q in((768,310),(280,480))])
+S('duvet far corner',[P(267,*q,y=2.6) for q in((230,300),)]);S('duvet foot bottom f259',[P(259,*q,x=8.9) for q in((400,500),(375,330),(440,540))])
+S('switch x6.2',[P(259,*q,x=6.2) for q in((775,275),(820,365))]);S('panel elec x6.2',[P(259,*q,x=6.2) for q in((862,210),(890,0),(955,215))]);S('f263/255',[P(255,*q,x=6.2) for q in((730,170),(735,60))])
+S('wall end x6.2 f259/267',[P(259,*q,x=6.2) for q in((722,500),(770,50))])
+S('Rtable top',[P(279,*q,y=3.0) for q in((743,267),(866,288),(800,255),(800,293))])

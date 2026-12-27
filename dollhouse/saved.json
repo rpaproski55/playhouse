@@ -1,0 +1,408 @@
+{
+ "current": {
+  "v": 1,
+  "f": [
+   {
+    "i": "balcony-set",
+    "c": "o-balcony-set",
+    "x": -11.4,
+    "y": 0,
+    "z": -14.8,
+    "r": 0
+   },
+   {
+    "i": "bed",
+    "c": "o-bed",
+    "x": 2.75,
+    "y": 0,
+    "z": 19.07,
+    "r": 0
+   },
+   {
+    "i": "bedside-table",
+    "c": "o-bedside-table",
+    "x": -1.75,
+    "y": 0,
+    "z": 13.35,
+    "r": 0
+   },
+   {
+    "i": "bedside-table-with-lamp",
+    "c": "o-bedside-table-with-lamp",
+    "x": -1.75,
+    "y": 0,
+    "z": 24.95,
+    "r": 0
+   },
+   {
+    "i": "cat",
+    "c": "o-cat",
+    "x": -9.7,
+    "y": 0,
+    "z": -9.3,
+    "r": -0.1
+   },
+   {
+    "i": "coffee-table",
+    "c": "o-coffee-table",
+    "x": -0.1,
+    "y": 0,
+    "z": -1.1,
+    "r": 0
+   },
+   {
+    "i": "desk",
+    "c": "o-desk",
+    "x": -7.45,
+    "y": 0,
+    "z": 11.55,
+    "r": 0
+   },
+   {
+    "i": "desk-chair",
+    "c": "o-desk-chair",
+    "x": -7.35,
+    "y": 0,
+    "z": 9.1,
+    "r": 0
+   },
+   {
+    "i": "dining-chair",
+    "c": "o-dining-chair",
+    "x": -6.55,
+    "y": 0,
+    "z": -2.05,
+    "r": -1.57
+   },
+   {
+    "i": "dining-chair-2",
+    "c": "o-dining-chair",
+    "x": -10,
+    "y": 0,
+    "z": -5.75,
+    "r": 0
+   },
+   {
+    "i": "dining-chair-3",
+    "c": "o-dining-chair",
+    "x": -14.5,
+    "y": 0,
+    "z": -2.3,
+    "r": 1.57
+   },
+   {
+    "i": "dining-chair-with-bag",
+    "c": "o-dining-chair-with-bag",
+    "x": -9.8,
+    "y": 0,
+    "z": 1.45,
+    "r": 3.14
+   },
+   {
+    "i": "dining-table",
+    "c": "o-dining-table",
+    "x": -10.5,
+    "y": 0,
+    "z": -2.3,
+    "r": 0
+   },
+   {
+    "i": "door-mat",
+    "c": "o-door-mat",
+    "x": -17.4,
+    "y": 0,
+    "z": -9.4,
+    "r": 0
+   },
+   {
+    "i": "paper-floor-lamp",
+    "c": "o-paper-floor-lamp",
+    "x": -2.65,
+    "y": 0,
+    "z": 5.3,
+    "r": 0
+   },
+   {
+    "i": "robot-vacuum",
+    "c": "o-robot-vacuum",
+    "x": 0.45,
+    "y": 0,
+    "z": 4.75,
+    "r": 0
+   },
+   {
+    "i": "rug",
+    "c": "o-rug",
+    "x": 2.35,
+    "y": 0,
+    "z": -1.95,
+    "r": 0
+   },
+   {
+    "i": "sectional-sofa",
+    "c": "o-sectional-sofa",
+    "x": 2.9,
+    "y": 0,
+    "z": -7.9,
+    "r": 0
+   },
+   {
+    "i": "side-table",
+    "c": "o-side-table",
+    "x": 10.85,
+    "y": 0,
+    "z": -4.2,
+    "r": 0
+   },
+   {
+    "i": "storage-basket",
+    "c": "o-storage-basket",
+    "x": -12.1,
+    "y": 0,
+    "z": 12.1,
+    "r": 0
+   },
+   {
+    "i": "tv",
+    "c": "o-tv",
+    "x": 1.85,
+    "y": 0,
+    "z": 5.2,
+    "r": 0
+   },
+   {
+    "i": "tv-stand",
+    "c": "o-tv-stand",
+    "x": 1.85,
+    "y": 0,
+    "z": 5.35,
+    "r": 0
+   }
+  ],
+  "a": [
+   {
+    "i": "art-lakeside",
+    "s": "g:lake",
+    "r": 1.4,
+    "w": 3.64,
+    "k": "-3.3,26.8,11.9,26.8",
+    "u": 8.75,
+    "y": 0
+   },
+   {
+    "i": "art-winter",
+    "s": "g:winter",
+    "r": 1.4,
+    "w": 3.64,
+    "k": "-3.3,26.8,11.9,26.8",
+    "u": 4.5,
+    "y": 0
+   }
+  ],
+  "x": []
+ },
+ "sample-base": {
+  "v": 1,
+  "f": [
+   {
+    "i": "balcony-set",
+    "c": "o-balcony-set",
+    "x": -11.4,
+    "y": 0,
+    "z": -14.8,
+    "r": 0
+   },
+   {
+    "i": "bed",
+    "c": "o-bed",
+    "x": 2.75,
+    "y": 0,
+    "z": 19.07,
+    "r": 0
+   },
+   {
+    "i": "bedside-table",
+    "c": "o-bedside-table",
+    "x": -1.75,
+    "y": 0,
+    "z": 13.35,
+    "r": 0
+   },
+   {
+    "i": "bedside-table-with-lamp",
+    "c": "o-bedside-table-with-lamp",
+    "x": -1.75,
+    "y": 0,
+    "z": 24.95,
+    "r": 0
+   },
+   {
+    "i": "cat",
+    "c": "o-cat",
+    "x": -9.7,
+    "y": 0,
+    "z": -9.3,
+    "r": -0.1
+   },
+   {
+    "i": "coffee-table",
+    "c": "o-coffee-table",
+    "x": -0.1,
+    "y": 0,
+    "z": -1.1,
+    "r": 0
+   },
+   {
+    "i": "desk",
+    "c": "o-desk",
+    "x": -7.45,
+    "y": 0,
+    "z": 11.55,
+    "r": 0
+   },
+   {
+    "i": "desk-chair",
+    "c": "o-desk-chair",
+    "x": -7.35,
+    "y": 0,
+    "z": 9.1,
+    "r": 0
+   },
+   {
+    "i": "dining-chair",
+    "c": "o-dining-chair",
+    "x": -6.55,
+    "y": 0,
+    "z": -2.05,
+    "r": -1.57
+   },
+   {
+    "i": "dining-chair-2",
+    "c": "o-dining-chair",
+    "x": -10,
+    "y": 0,
+    "z": -5.75,
+    "r": 0
+   },
+   {
+    "i": "dining-chair-3",
+    "c": "o-dining-chair",
+    "x": -14.5,
+    "y": 0,
+    "z": -2.3,
+    "r": 1.57
+   },
+   {
+    "i": "dining-chair-with-bag",
+    "c": "o-dining-chair-with-bag",
+    "x": -9.8,
+    "y": 0,
+    "z": 1.45,
+    "r": 3.14
+   },
+   {
+    "i": "dining-table",
+    "c": "o-dining-table",
+    "x": -10.5,
+    "y": 0,
+    "z": -2.3,
+    "r": 0
+   },
+   {
+    "i": "door-mat",
+    "c": "o-door-mat",
+    "x": -17.4,
+    "y": 0,
+    "z": -9.4,
+    "r": 0
+   },
+   {
+    "i": "paper-floor-lamp",
+    "c": "o-paper-floor-lamp",
+    "x": -2.65,
+    "y": 0,
+    "z": 5.3,
+    "r": 0
+   },
+   {
+    "i": "robot-vacuum",
+    "c": "o-robot-vacuum",
+    "x": 0.45,
+    "y": 0,
+    "z": 4.75,
+    "r": 0
+   },
+   {
+    "i": "rug",
+    "c": "rcream",
+    "x": 2.35,
+    "y": 0,
+    "z": -1.95,
+    "r": 0
+   },
+   {
+    "i": "sectional-sofa",
+    "c": "o-sectional-sofa",
+    "x": 2.9,
+    "y": 0,
+    "z": -7.9,
+    "r": 0
+   },
+   {
+    "i": "side-table",
+    "c": "o-side-table",
+    "x": 10.85,
+    "y": 0,
+    "z": -4.2,
+    "r": 0
+   },
+   {
+    "i": "storage-basket",
+    "c": "o-storage-basket",
+    "x": -12.1,
+    "y": 0,
+    "z": 12.1,
+    "r": 0
+   },
+   {
+    "i": "tv",
+    "c": "o-tv",
+    "x": 1.85,
+    "y": 0,
+    "z": 5.2,
+    "r": 0
+   },
+   {
+    "i": "tv-stand",
+    "c": "o-tv-stand",
+    "x": 1.85,
+    "y": 0,
+    "z": 5.35,
+    "r": 0
+   }
+  ],
+  "a": [
+   {
+    "i": "art-lakeside",
+    "s": "g:lake",
+    "r": 1.4,
+    "w": 3.64,
+    "k": "-3.3,26.8,11.9,26.8",
+    "u": 8.75,
+    "y": 0
+   },
+   {
+    "i": "art-winter",
+    "s": "g:winter",
+    "r": 1.4,
+    "w": 3.64,
+    "k": "-3.3,26.8,11.9,26.8",
+    "u": 4.5,
+    "y": 0
+   }
+  ],
+  "x": [],
+  "name": "Base",
+  "t": 1
+ }
+}

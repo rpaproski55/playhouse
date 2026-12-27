@@ -1,0 +1,16 @@
+# Private or bulky source material: keep it out of the repo
+*.MOV
+*.mov
+*.mp4
+*.tar
+*.tar.part-*
+training-data/
+backups/
+restore-points/
+
+# Installed or generated
+node_modules/
+__pycache__/
+dollhouse/s_*.jpg
+dollhouse/t_*.jpg
+dollhouse/o_*.txt
