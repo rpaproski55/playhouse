@@ -9,6 +9,7 @@ An interactive 3D dollhouse of a real apartment, modelled in Three.js from a pho
 | `dollhouse/page.html` | The model source. Edit this one. |
 | `dollhouse/build.py` | Writes `index.html`, the page to publish. |
 | `dollhouse/act.mjs`, `shot.mjs`, `rec.mjs` | Browser tests and screenshots. |
+| `engine/` | The same page with the apartment taken out, for building other rooms. See [engine/README.md](engine/README.md). |
 | `scripts/` | The pipeline that measures a room from video. |
 
 ## Build and test

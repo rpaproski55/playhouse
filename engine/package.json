@@ -1,0 +1,14 @@
+{
+ "name": "doll",
+ "version": "1.0.0",
+ "description": "",
+ "main": "index.js",
+ "scripts": {},
+ "keywords": [],
+ "author": "",
+ "license": "ISC",
+ "dependencies": {
+  "playwright-core": "1.66.1",
+  "three": "0.180.0"
+ }
+}
